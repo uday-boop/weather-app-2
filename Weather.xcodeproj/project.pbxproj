@@ -1,0 +1,698 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001 /* AppDelegate.swift */; };
+		A1000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000002 /* SceneDelegate.swift */; };
+		A1000003 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000003 /* AppCoordinator.swift */; };
+		A1000010 /* DependencyContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000010 /* DependencyContainer.swift */; };
+		A1000011 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000011 /* Constants.swift */; };
+		A1000020 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000020 /* NetworkService.swift */; };
+		A1000021 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000021 /* NetworkError.swift */; };
+		A1000022 /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000022 /* Endpoint.swift */; };
+		A1000030 /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000030 /* WeatherService.swift */; };
+		A1000031 /* WeatherServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000031 /* WeatherServiceProtocol.swift */; };
+		A1000040 /* LocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000040 /* LocationService.swift */; };
+		A1000041 /* LocationServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000041 /* LocationServiceProtocol.swift */; };
+		A1000050 /* ImageCacheService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000050 /* ImageCacheService.swift */; };
+		A1000051 /* ImageCacheServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000051 /* ImageCacheServiceProtocol.swift */; };
+		A1000060 /* PersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000060 /* PersistenceService.swift */; };
+		A1000061 /* PersistenceServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000061 /* PersistenceServiceProtocol.swift */; };
+		A1000070 /* WeatherResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000070 /* WeatherResponse.swift */; };
+		A1000080 /* WeatherCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000080 /* WeatherCoordinator.swift */; };
+		A1000081 /* WeatherViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000081 /* WeatherViewController.swift */; };
+		A1000082 /* WeatherView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000082 /* WeatherView.swift */; };
+		A1000083 /* WeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000083 /* WeatherViewModel.swift */; };
+		A1000090 /* UIViewController+Hosting.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000090 /* UIViewController+Hosting.swift */; };
+		A1000091 /* ErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000091 /* ErrorView.swift */; };
+		A1000092 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000092 /* LoadingView.swift */; };
+		A1000093 /* CachedAsyncImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000093 /* CachedAsyncImage.swift */; };
+		A1000100 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2000100 /* Assets.xcassets */; };
+		A1000101 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A2000101 /* LaunchScreen.storyboard */; };
+		A1000200 /* WeatherViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000200 /* WeatherViewModelTests.swift */; };
+		A1000201 /* WeatherServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000201 /* WeatherServiceTests.swift */; };
+		A1000202 /* MockWeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000202 /* MockWeatherService.swift */; };
+		A1000203 /* MockLocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000203 /* MockLocationService.swift */; };
+		A1000204 /* MockPersistenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000204 /* MockPersistenceService.swift */; };
+		A1000205 /* MockImageCacheService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000205 /* MockImageCacheService.swift */; };
+		A1000206 /* WeatherResponseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000206 /* WeatherResponseTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A3000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A4000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A5000001;
+			remoteInfo = Weather;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A2000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A2000002 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		A2000003 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		A2000010 /* DependencyContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DependencyContainer.swift; sourceTree = "<group>"; };
+		A2000011 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		A2000020 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		A2000021 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		A2000022 /* Endpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Endpoint.swift; sourceTree = "<group>"; };
+		A2000030 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		A2000031 /* WeatherServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherServiceProtocol.swift; sourceTree = "<group>"; };
+		A2000040 /* LocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationService.swift; sourceTree = "<group>"; };
+		A2000041 /* LocationServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationServiceProtocol.swift; sourceTree = "<group>"; };
+		A2000050 /* ImageCacheService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageCacheService.swift; sourceTree = "<group>"; };
+		A2000051 /* ImageCacheServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageCacheServiceProtocol.swift; sourceTree = "<group>"; };
+		A2000060 /* PersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceService.swift; sourceTree = "<group>"; };
+		A2000061 /* PersistenceServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceServiceProtocol.swift; sourceTree = "<group>"; };
+		A2000070 /* WeatherResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherResponse.swift; sourceTree = "<group>"; };
+		A2000080 /* WeatherCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCoordinator.swift; sourceTree = "<group>"; };
+		A2000081 /* WeatherViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewController.swift; sourceTree = "<group>"; };
+		A2000082 /* WeatherView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherView.swift; sourceTree = "<group>"; };
+		A2000083 /* WeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewModel.swift; sourceTree = "<group>"; };
+		A2000090 /* UIViewController+Hosting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Hosting.swift"; sourceTree = "<group>"; };
+		A2000091 /* ErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorView.swift; sourceTree = "<group>"; };
+		A2000092 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		A2000093 /* CachedAsyncImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CachedAsyncImage.swift; sourceTree = "<group>"; };
+		A2000100 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2000101 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A2000102 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A2000200 /* WeatherViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewModelTests.swift; sourceTree = "<group>"; };
+		A2000201 /* WeatherServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherServiceTests.swift; sourceTree = "<group>"; };
+		A2000202 /* MockWeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockWeatherService.swift; sourceTree = "<group>"; };
+		A2000203 /* MockLocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockLocationService.swift; sourceTree = "<group>"; };
+		A2000204 /* MockPersistenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockPersistenceService.swift; sourceTree = "<group>"; };
+		A2000205 /* MockImageCacheService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockImageCacheService.swift; sourceTree = "<group>"; };
+		A2000206 /* WeatherResponseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherResponseTests.swift; sourceTree = "<group>"; };
+		A2000300 /* Weather.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Weather.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000301 /* WeatherTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A6000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A7000001 = {
+			isa = PBXGroup;
+			children = (
+				A7000002 /* Weather */,
+				A7000020 /* WeatherTests */,
+				A7000030 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A7000002 /* Weather */ = {
+			isa = PBXGroup;
+			children = (
+				A7000003 /* App */,
+				A7000004 /* Core */,
+				A7000005 /* Services */,
+				A7000010 /* Models */,
+				A7000011 /* Screens */,
+				A7000013 /* Common */,
+				A7000016 /* Resources */,
+			);
+			path = Weather;
+			sourceTree = "<group>";
+		};
+		A7000003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A2000001 /* AppDelegate.swift */,
+				A2000002 /* SceneDelegate.swift */,
+				A2000003 /* AppCoordinator.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A7000004 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A2000010 /* DependencyContainer.swift */,
+				A2000011 /* Constants.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A7000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A7000006 /* NetworkService */,
+				A7000007 /* WeatherService */,
+				A7000008 /* LocationService */,
+				A7000009 /* ImageCacheService */,
+				A700000A /* PersistenceService */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A7000006 /* NetworkService */ = {
+			isa = PBXGroup;
+			children = (
+				A2000020 /* NetworkService.swift */,
+				A2000021 /* NetworkError.swift */,
+				A2000022 /* Endpoint.swift */,
+			);
+			path = NetworkService;
+			sourceTree = "<group>";
+		};
+		A7000007 /* WeatherService */ = {
+			isa = PBXGroup;
+			children = (
+				A2000030 /* WeatherService.swift */,
+				A2000031 /* WeatherServiceProtocol.swift */,
+			);
+			path = WeatherService;
+			sourceTree = "<group>";
+		};
+		A7000008 /* LocationService */ = {
+			isa = PBXGroup;
+			children = (
+				A2000040 /* LocationService.swift */,
+				A2000041 /* LocationServiceProtocol.swift */,
+			);
+			path = LocationService;
+			sourceTree = "<group>";
+		};
+		A7000009 /* ImageCacheService */ = {
+			isa = PBXGroup;
+			children = (
+				A2000050 /* ImageCacheService.swift */,
+				A2000051 /* ImageCacheServiceProtocol.swift */,
+			);
+			path = ImageCacheService;
+			sourceTree = "<group>";
+		};
+		A700000A /* PersistenceService */ = {
+			isa = PBXGroup;
+			children = (
+				A2000060 /* PersistenceService.swift */,
+				A2000061 /* PersistenceServiceProtocol.swift */,
+			);
+			path = PersistenceService;
+			sourceTree = "<group>";
+		};
+		A7000010 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A2000070 /* WeatherResponse.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A7000011 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				A7000012 /* Weather */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		A7000012 /* Weather */ = {
+			isa = PBXGroup;
+			children = (
+				A2000080 /* WeatherCoordinator.swift */,
+				A2000081 /* WeatherViewController.swift */,
+				A2000082 /* WeatherView.swift */,
+				A2000083 /* WeatherViewModel.swift */,
+			);
+			path = Weather;
+			sourceTree = "<group>";
+		};
+		A7000013 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				A7000014 /* Extensions */,
+				A7000015 /* Views */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		A7000014 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				A2000090 /* UIViewController+Hosting.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		A7000015 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A2000091 /* ErrorView.swift */,
+				A2000092 /* LoadingView.swift */,
+				A2000093 /* CachedAsyncImage.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A7000016 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A2000100 /* Assets.xcassets */,
+				A2000101 /* LaunchScreen.storyboard */,
+				A2000102 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A7000020 /* WeatherTests */ = {
+			isa = PBXGroup;
+			children = (
+				A2000200 /* WeatherViewModelTests.swift */,
+				A2000201 /* WeatherServiceTests.swift */,
+				A2000206 /* WeatherResponseTests.swift */,
+				A7000021 /* Mocks */,
+			);
+			path = WeatherTests;
+			sourceTree = "<group>";
+		};
+		A7000021 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				A2000202 /* MockWeatherService.swift */,
+				A2000203 /* MockLocationService.swift */,
+				A2000204 /* MockPersistenceService.swift */,
+				A2000205 /* MockImageCacheService.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
+		A7000030 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2000300 /* Weather.app */,
+				A2000301 /* WeatherTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A5000001 /* Weather */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A8000003 /* Build configuration list for PBXNativeTarget "Weather" */;
+			buildPhases = (
+				A9000001 /* Sources */,
+				A6000001 /* Frameworks */,
+				AA000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Weather;
+			productName = Weather;
+			productReference = A2000300 /* Weather.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A5000002 /* WeatherTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A8000006 /* Build configuration list for PBXNativeTarget "WeatherTests" */;
+			buildPhases = (
+				A9000002 /* Sources */,
+				A6000002 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A3000002 /* PBXTargetDependency */,
+			);
+			name = WeatherTests;
+			productName = WeatherTests;
+			productReference = A2000301 /* WeatherTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A4000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					A5000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					A5000002 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = A5000001;
+					};
+				};
+			};
+			buildConfigurationList = A8000001 /* Build configuration list for PBXProject "Weather" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A7000001;
+			productRefGroup = A7000030 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A5000001 /* Weather */,
+				A5000002 /* WeatherTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000100 /* Assets.xcassets in Resources */,
+				A1000101 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A9000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000001 /* AppDelegate.swift in Sources */,
+				A1000002 /* SceneDelegate.swift in Sources */,
+				A1000003 /* AppCoordinator.swift in Sources */,
+				A1000010 /* DependencyContainer.swift in Sources */,
+				A1000011 /* Constants.swift in Sources */,
+				A1000020 /* NetworkService.swift in Sources */,
+				A1000021 /* NetworkError.swift in Sources */,
+				A1000022 /* Endpoint.swift in Sources */,
+				A1000030 /* WeatherService.swift in Sources */,
+				A1000031 /* WeatherServiceProtocol.swift in Sources */,
+				A1000040 /* LocationService.swift in Sources */,
+				A1000041 /* LocationServiceProtocol.swift in Sources */,
+				A1000050 /* ImageCacheService.swift in Sources */,
+				A1000051 /* ImageCacheServiceProtocol.swift in Sources */,
+				A1000060 /* PersistenceService.swift in Sources */,
+				A1000061 /* PersistenceServiceProtocol.swift in Sources */,
+				A1000070 /* WeatherResponse.swift in Sources */,
+				A1000080 /* WeatherCoordinator.swift in Sources */,
+				A1000081 /* WeatherViewController.swift in Sources */,
+				A1000082 /* WeatherView.swift in Sources */,
+				A1000083 /* WeatherViewModel.swift in Sources */,
+				A1000090 /* UIViewController+Hosting.swift in Sources */,
+				A1000091 /* ErrorView.swift in Sources */,
+				A1000092 /* LoadingView.swift in Sources */,
+				A1000093 /* CachedAsyncImage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000200 /* WeatherViewModelTests.swift in Sources */,
+				A1000201 /* WeatherServiceTests.swift in Sources */,
+				A1000202 /* MockWeatherService.swift in Sources */,
+				A1000203 /* MockLocationService.swift in Sources */,
+				A1000204 /* MockPersistenceService.swift in Sources */,
+				A1000205 /* MockImageCacheService.swift in Sources */,
+				A1000206 /* WeatherResponseTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A3000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A5000001 /* Weather */;
+			targetProxy = A3000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AB000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AB000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AB000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Weather/Resources/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Weather app needs your location to show local weather conditions.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.weather.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AB000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Weather/Resources/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Weather app needs your location to show local weather conditions.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.weather.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AB000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.weather.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Weather.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Weather";
+			};
+			name = Debug;
+		};
+		AB000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.weather.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Weather.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Weather";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A8000001 /* Build configuration list for PBXProject "Weather" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB000001 /* Debug */,
+				AB000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A8000003 /* Build configuration list for PBXNativeTarget "Weather" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB000003 /* Debug */,
+				AB000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A8000006 /* Build configuration list for PBXNativeTarget "WeatherTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB000005 /* Debug */,
+				AB000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A4000001 /* Project object */;
+}
